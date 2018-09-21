@@ -11,5 +11,7 @@
 ***
 Docker是一种适用于开发，部署和运行应用的开放平台，使得我们能够将应用从基础环境中分离并快速部署。在Docker的基础上，我们的环境配置将使用通用的方法去进行。基于Docker开发的应用，不需要重复得进行环境的重复配置，有效的减少了程序开发和应用部署之间的时间间隔。
 ### Docker基本组件
-![Docker Architecture](https://github.com/battlegu01/docker-wiki/raw/master/docker-architecture.png)
+<img src="https://github.com/battlegu01/docker-wiki/raw/master/docker-architecture.png" width="500px" />
+
+
 
