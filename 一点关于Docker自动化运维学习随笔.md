@@ -15,5 +15,13 @@ Docker是一种适用于开发，部署和运行应用的开放平台，使得�
 
 * Docker Host<br/>
 Docker Host我的理解是运行有Docker服务的主机或者虚拟机
-* Docker Daemon
-#### 感觉这个被看作为Docker的守护进程更为合适
+* Docker Daemon<br/>
+感觉这个被看作为Docker的守护进程，负责监听Docker API的请求、Docker容器的管理等重量级的工作，同时也负责与其他Docker守护进程通信，实现一个有效的Docker服务。
+* images<br/>
+镜像，我的理解就是包含了软件运行所需的各类系统环境的依赖集合，包括操作系统、数据库和各类中间件
+* container<br/>
+区别于镜像，container是docker守护进程管理的一个实例，可以看做一个轻量级的虚拟机，能够灵活的共享宿主机的资源，通常从镜像中创建容器实例。
+* Registry<br/>
+我的理解是镜像仓库，类似github仓库一样，可以实现镜像的push，pull等操作，从而实现镜像的共享和自动获取
+* Client<br/>
+客户端，通过对守护进程的API接口的调用实现用户与Docker服务的交互，常见的有CLI命令行界面
