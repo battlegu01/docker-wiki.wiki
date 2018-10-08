@@ -13,7 +13,7 @@ Docker是一种适用于开发，部署和运行应用的开放平台，使得�
 ### Docker基本组件
 <img src="https://github.com/battlegu01/docker-wiki/raw/master/docker-architecture.png" width="500px" />
 
-* Docker Host
+* Docker Host<br/>
 Docker Host我的理解是运行有Docker服务的主机或者虚拟机
 * Docker Daemon
-感觉这个被看作为Docker的守护进程更为合适
+#### 感觉这个被看作为Docker的守护进程更为合适
